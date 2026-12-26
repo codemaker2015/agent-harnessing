@@ -26,16 +26,10 @@
 python3.12 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 echo "OPENAI_API_KEY=sk-..." > .env
-
-# Hermes Agent: separate Python 3.14 env (needs git + uv)
-./scripts/setup_hermes.sh
 ```
 
 Each extra framework comes as a pair, a basic agent first and a harness second. The basic agents (06, 09, 11, 13) all run the same "support desk" scenario (a read-only `get_order` tool, a gated `refund_order` tool, a scripted approver, an audit hook, a step budget, two turns of memory), so the frameworks can be compared line by line. The harnesses (07, 10, 12, 14) assemble every layer on the SRE on-call task from example 03. LangChain Deep Agents (08) and the Claude Agent SDK (15) are already harnesses, so they only have the harness example. Each one needs its own virtual environment because their dependency pins conflict; the pinned versions are in [`requirements-frameworks/`](requirements-frameworks/):
 
-```bash
-./scripts/setup_frameworks.sh              # all six (several GB), or: ./scripts/setup_frameworks.sh langgraph
-```
 
 ## Run
 
