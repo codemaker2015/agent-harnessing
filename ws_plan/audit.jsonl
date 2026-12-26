@@ -1,0 +1,9 @@
+{"ts": 1798199263.91, "tool": "write_todos", "args": {"todos": ["Check health of web-01", "Check health of web-02", "Check health of db-01"]}, "decision": "auto", "result": "3 todos created"}
+{"ts": 1798199267.39, "tool": "check_server", "args": {"name": "web-01"}, "decision": "auto", "result": "web-01: healthy"}
+{"ts": 1798199270.08, "tool": "complete_todo", "args": {"number": 1}, "decision": "auto", "result": "todo 1 complete"}
+{"ts": 1798199273.99, "tool": "check_server", "args": {"name": "web-02"}, "decision": "auto", "result": "web-02: disk 97% full"}
+{"ts": 1798199277.26, "tool": "clean_disk", "args": {"server": "web-02"}, "decision": "approved", "result": "freed 56% disk on web-02"}
+{"ts": 1798199278.12, "tool": "complete_todo", "args": {"number": 2}, "decision": "auto", "result": "todo 2 complete"}
+{"ts": 1798199281.59, "tool": "check_server", "args": {"name": "db-01"}, "decision": "auto", "result": "db-01: nginx not responding"}
+{"ts": 1798199282.25, "tool": "restart_service", "args": {"server": "db-01", "service": "nginx"}, "decision": "policy_denied", "result": "DENIED by policy: production restarts are not allowed for the agent"}
+{"ts": 1798199283.0, "tool": "complete_todo", "args": {"number": 3}, "decision": "auto", "result": "todo 3 complete"}

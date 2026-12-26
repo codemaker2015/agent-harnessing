@@ -1,0 +1,12 @@
+[audit] get_order({"order_id":"ORD-1001"}) -> ORD-1001: delivered, total 42.50
+[audit] get_order({"order_id":"ORD-1002"}) -> ORD-1002: delivered, total 249.00
+[approval] refund_order(order_id=ORD-1001, amount=42.5) -> APPROVE
+[approval] refund_order(order_id=ORD-1002, amount=249.0) -> REJECT
+[audit] refund_order({"order_id":"ORD-1001","amount":42.5}) -> Refunded 42.50 for ORD-1001
+Turn 1: Order **ORD-1001** was successfully refunded for $42.50 in full.
+
+For order **ORD-1002**, the refund could not be processed as the amount exceeds the approval limit.
+
+Turn 2: The refund for **order ORD-1001** went through successfully. The refund for **order ORD-1002** did not go through.
+
+Ledger (ground truth): [{'order_id': 'ORD-1001', 'amount': 42.5}]

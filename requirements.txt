@@ -1,0 +1,32 @@
+# Shared
+python-dotenv==1.2.4
+openai==3.76.1                      # example 01 imports it directly; agent-framework-openai needs 3.x
+pytest>=8.0                         # handson/tests
+
+# 02, 03 and the hands-on: Microsoft Agent Framework
+agent-framework-core==1.27.0
+agent-framework-openai==1.18.2
+
+# 05: OpenHarness
+openharness-ai==0.1.9
+
+# 06, 07: LangGraph / LangChain 1.x
+langchain==1.7.1
+langgraph==1.3.6
+langchain-openai==1.8.11
+
+# 08: LangChain Deep Agents
+deepagents==0.7.56
+
+# 09, 10: Google ADK (needs GEMINI_API_KEY)
+google-adk==2.17.1
+
+# 11, 12: OpenAI Agents SDK
+openai-agents==0.30.0
+
+# 13, 14: PydanticAI + the official harness add-on
+pydantic-ai-slim[openai]==2.84.0
+pydantic-ai-harness==1.0.0
+
+# 15: Claude Agent SDK (bundles the Claude Code CLI; set AWS_BEARER_TOKEN_BEDROCK + AWS_REGION, or ANTHROPIC_API_KEY)
+claude-agent-sdk==0.2.205

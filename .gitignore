@@ -1,0 +1,17 @@
+.env
+.venv/
+.venv-hermes/
+third_party/
+hermes-overrides.txt
+.hermes-home/
+.openharness-home/
+agent-file-memory/
+examples/workspace_01/
+examples/workspace_05/
+handson/data/
+handson/output/
+__pycache__/
+.pytest_cache/
+.venvs/
+examples/workspace_0[7-8]/
+examples/workspace_1[0-9]/

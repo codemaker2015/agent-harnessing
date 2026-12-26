@@ -1,0 +1,11 @@
+   [audit] get_invoice({'invoice_id': 'INV-7'}) -> INV-7: 1200.0 USD (0.3 ms)
+   [audit] convert_currency({'amount': 1200.0, 'source': 'USD', 'target': 'INR'}) -> 1200.0 USD = 106,080.00 INR (rate 88.4) (0.7 ms)
+Turn 1: Invoice INV-7 is 106,080.00 INR. 
+
+   [audit] get_invoice({'invoice_id': 'INV-9'}) -> INV-9: 450.0 EUR (0.6 ms)
+   [audit] convert_currency({'amount': 450.0, 'source': 'EUR', 'target': 'INR'}) -> 450.0 EUR = 46,395.00 INR (rate 103.1) (0.8 ms)
+Turn 2: Invoice INV-9 is 46,395.00 INR. 
+
+Turn 3: The total of both invoices in INR is 152,475.00.
+
+Session now holds 14 messages

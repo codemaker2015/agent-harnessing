@@ -1,0 +1,7 @@
+chat(): LLM agents need guardrails to ensure ethical, safe, and accurate use of tools, preventing misuse and errors. 
+
+Turn 1: Order ORD-1001 is shipped.  
+Order ORD-1002 is held due to address verification.
+  tools used: ['tool_describe', 'get_order_status', 'get_order_status']
+Turn 2: Order ORD-1002 needs action from you for address verification.
+  transcript length: 9 messages
